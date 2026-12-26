@@ -1,0 +1,11 @@
+{
+  "name": "komari",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Komari monitor server (Go backend) with the Prisma Compute Service entry and build script",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node server/index.mjs"
+  }
+}
